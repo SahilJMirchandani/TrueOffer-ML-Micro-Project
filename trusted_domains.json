@@ -1,0 +1,167 @@
+{
+  "version": "1.0",
+  "curated_by": "Team 3 (Member A)",
+  "total_companies": 20,
+  "companies": [
+    {
+      "name": "Tata Consultancy Services (TCS)",
+      "brand": "tcs",
+      "official_domains": ["tcs.com"],
+      "careers_url": "https://www.tcs.com/careers",
+      "verified_portal": "nextstep.tcs.com",
+      "notes": "TCS never demands registration or laptop security deposits."
+    },
+    {
+      "name": "Wipro Technologies",
+      "brand": "wipro",
+      "official_domains": ["wipro.com"],
+      "careers_url": "https://careers.wipro.com",
+      "verified_portal": "careers.wipro.com",
+      "notes": "Wipro does not charge any training or onboarding fees."
+    },
+    {
+      "name": "Infosys",
+      "brand": "infosys",
+      "official_domains": ["infosys.com"],
+      "careers_url": "https://www.infosys.com/careers",
+      "verified_portal": "infytq.onwingspan.com",
+      "notes": "Official communications strictly originate from @infosys.com."
+    },
+    {
+      "name": "Cognizant",
+      "brand": "cognizant",
+      "official_domains": ["cognizant.com"],
+      "careers_url": "https://careers.cognizant.com",
+      "verified_portal": "genc.cognizant.com",
+      "notes": "No security fees or laptop deposits."
+    },
+    {
+      "name": "HCL Technologies",
+      "brand": "hcl",
+      "official_domains": ["hcltech.com", "hcl.com"],
+      "careers_url": "https://www.hcltech.com/careers",
+      "verified_portal": "hclfirstcareers.com",
+      "notes": "Never conduct interviews over Telegram."
+    },
+    {
+      "name": "Tech Mahindra",
+      "brand": "techmahindra",
+      "official_domains": ["techmahindra.com"],
+      "careers_url": "https://careers.techmahindra.com",
+      "verified_portal": "careers.techmahindra.com",
+      "notes": "Official recruitment helpline available."
+    },
+    {
+      "name": "Accenture",
+      "brand": "accenture",
+      "official_domains": ["accenture.com"],
+      "careers_url": "https://www.accenture.com/in-en/careers",
+      "verified_portal": "accenture.com/candidate",
+      "notes": "Accenture does not charge fees at any hiring stage."
+    },
+    {
+      "name": "Capgemini",
+      "brand": "capgemini",
+      "official_domains": ["capgemini.com"],
+      "careers_url": "https://www.capgemini.com/careers",
+      "verified_portal": "capgemini.com/jobs",
+      "notes": "Official candidate portal exclusively."
+    },
+    {
+      "name": "Google",
+      "brand": "google",
+      "official_domains": ["google.com"],
+      "careers_url": "https://careers.google.com",
+      "verified_portal": "careers.google.com",
+      "notes": "Google recruiters communicate only from @google.com."
+    },
+    {
+      "name": "Microsoft",
+      "brand": "microsoft",
+      "official_domains": ["microsoft.com"],
+      "careers_url": "https://careers.microsoft.com",
+      "verified_portal": "careers.microsoft.com",
+      "notes": "Official interview invitations via Teams / @microsoft.com."
+    },
+    {
+      "name": "Amazon",
+      "brand": "amazon",
+      "official_domains": ["amazon.com", "amazon.jobs"],
+      "careers_url": "https://www.amazon.jobs",
+      "verified_portal": "amazon.jobs",
+      "notes": "No interviews or offers conducted over WhatsApp."
+    },
+    {
+      "name": "IBM",
+      "brand": "ibm",
+      "official_domains": ["ibm.com"],
+      "careers_url": "https://www.ibm.com/careers",
+      "verified_portal": "ibm.com/jobs",
+      "notes": "Official enterprise communication channels only."
+    },
+    {
+      "name": "Deloitte",
+      "brand": "deloitte",
+      "official_domains": ["deloitte.com"],
+      "careers_url": "https://www2.deloitte.com/careers",
+      "verified_portal": "deloitte.com/talent",
+      "notes": "Deloitte never requests personal banking credentials or PINs."
+    },
+    {
+      "name": "PwC",
+      "brand": "pwc",
+      "official_domains": ["pwc.com", "pwc.in"],
+      "careers_url": "https://www.pwc.in/careers",
+      "verified_portal": "pwc.wd3.myworkdayjobs.com",
+      "notes": "All communications on official domains."
+    },
+    {
+      "name": "Ernst & Young (EY)",
+      "brand": "ey",
+      "official_domains": ["ey.com"],
+      "careers_url": "https://www.ey.com/en_gl/careers",
+      "verified_portal": "ey.com/careers",
+      "notes": "Zero processing fee policy."
+    },
+    {
+      "name": "KPMG",
+      "brand": "kpmg",
+      "official_domains": ["kpmg.com", "kpmg.in"],
+      "careers_url": "https://home.kpmg/in/en/home/careers.html",
+      "verified_portal": "kpmg.com/careers",
+      "notes": "Official domain verification required."
+    },
+    {
+      "name": "Flipkart",
+      "brand": "flipkart",
+      "official_domains": ["flipkart.com"],
+      "careers_url": "https://www.flipkartcareers.com",
+      "verified_portal": "flipkartcareers.com",
+      "notes": "All campus offers are routed via TPO or official portal."
+    },
+    {
+      "name": "Zomato",
+      "brand": "zomato",
+      "official_domains": ["zomato.com"],
+      "careers_url": "https://www.zomato.com/careers",
+      "verified_portal": "zomato.com/careers",
+      "notes": "Beware of fake remote delivery coordinator emails."
+    },
+    {
+      "name": "Swiggy",
+      "brand": "swiggy",
+      "official_domains": ["swiggy.in", "swiggy.com"],
+      "careers_url": "https://careers.swiggy.com",
+      "verified_portal": "careers.swiggy.com",
+      "notes": "Recruitment exclusively from @swiggy.in."
+    },
+    {
+      "name": "Reliance Jio",
+      "brand": "jio",
+      "official_domains": ["jio.com", "ril.com"],
+      "careers_url": "https://careers.jio.com",
+      "verified_portal": "careers.jio.com",
+      "notes": "Jio never charges registration fees for employment."
+    }
+  ]
+}

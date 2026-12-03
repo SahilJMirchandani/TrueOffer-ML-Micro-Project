@@ -1,0 +1,26 @@
+# Kaggle data and big generated files (download the CSV yourself, see README)
+data/fake_job_postings.csv
+data/raw/*
+data/processed/*
+data/curated/*
+!data/**/.gitkeep
+ml/processed_emscad.csv
+*.db
+
+# live pipeline state (created when you press "Run pipeline")
+reports/pipeline_status.json
+reports/pipeline_runs.json
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# node
+node_modules/
+
+# secrets and OS
+.env
+.DS_Store
