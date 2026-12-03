@@ -1,7 +1,5 @@
 # TrueOffer-ML-Micro-Project
 
-# TrueOffer
-
 A machine learning based fake internship and job offer detector with sender-domain verification.
 Paste an offer email. TrueOffer marks the warning signs, rates how risky it looks, and tells you what to do next.
 
